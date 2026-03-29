@@ -32,14 +32,39 @@ L'application repose sur deux concepts fondamentaux de la programmation orienté
 * **`service/`** : Contient `StarService`, le moteur de l'application gérant la liste des étoiles.
 
 ---
+## 📸 Captures d'Écran
 
 <img width="374" height="782" alt="image" src="https://github.com/user-attachments/assets/56bc13a0-0bda-4b78-a22c-bd5c1b53b474" />
 
+## 🎥 Démonstration de l'Application
 
+Dans cette section, nous présentons le fonctionnement fluide de l'application à travers ses interfaces principales :
+
+
+### ✨ Points forts de l'interface :
+
+* **Images Circulaires :** Utilisation de composants personnalisés pour un rendu esthétique.
+* **Notation Interactive :** Intégration d'une `RatingBar` pour évaluer les performances de chaque star.
+* **Feedback visuel :** Mise à jour immédiate de la liste après chaque modification via le `StarService`.
 
 
 https://github.com/user-attachments/assets/1c091331-a784-405f-8530-194e9d444be4
 
 
+
+## 👤 Auteur
+
+* **École Normale Supérieure de Marrakech**
+  
+* **Réalisé par :** SALMA LAKHAL
+  
+* **Filière  :** CLE_INFO_S5
+  
+* **Année universitaire :** 2025/2026
+  
+* **Encadré par :** Pr. Mohamed LACHGAR
+
+* **Cours :** Programmation Mobile : Android avec Java
+  
 
 ---
